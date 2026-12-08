@@ -1,0 +1,14 @@
+string input = Console.ReadLine();
+
+string[] usernames = input.Split(',');
+
+foreach (string username in usernames)
+{
+    if (username.Length >= 3 &&
+        username.Length <= 16 &&
+        char.IsLetter(username[0]) &&
+        !username.Contains(" "))
+    {
+        Console.WriteLine(username);
+    }
+}
